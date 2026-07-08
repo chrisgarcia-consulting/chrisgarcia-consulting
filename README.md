@@ -8,10 +8,10 @@
 
 📍Mexico City → Washington, DC → London → Warsaw → Bath
 
-**Let’s connect\!** Email: [chris.garcia@chrisgarcia-consulting.me](mailto:chris.garcia@chrisgarcia-consulting.me) | Website: _coming soon_
+**Let’s connect!**  Email: [chris.garcia@chrisgarcia-consulting.me](mailto:chris.garcia@chrisgarcia-consulting.me) · Website: [_coming soon_](https://chrisgarcia-consulting.me/)
 
 ---
-[Ask me about](#-ask-me-about) | [How I can help](#-some-examples-of-how-i-can-help) | [Featured projects](#featured-projects) | [Open to collaboration](#-open-to-collaboration) | [About me](#-about-me)
+[Professional summary](#professional-summary) | [Ask me about](#-ask-me-about) | [How I can help](#-some-examples-of-how-i-can-help) | [Featured projects](#featured-projects) | [Open to collaboration](#-open-to-collaboration) | [About me](#-about-me)
 
 # Professional summary
 
