@@ -2,9 +2,9 @@
 
 **Senior QA Professional and Software Testing Consultant**
 
-### Hands-on manual testing | Automated solutions delivery & maintenance | QA/QE Management & strategy
+### Hands-on testing | Automated solutions delivery & maintenance | QA/QE Management & Strategy
 
-**Release Confidence • Software Reliability • Eggplant Test • Quality Services**
+**Release Confidence • Software Reliability • Quality Services • Eggplant Test**
 
 📍Mexico City → Washington, DC → London → Warsaw → Bath
 
